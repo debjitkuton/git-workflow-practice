@@ -38,6 +38,3 @@ git rebase branch_name
 Git & GitHub Crash Course for Beginners [2026]
   By- freeCodeCamp.org and logicBase Labs
 AI tools were used for understanding of few commands.
-
-
-Thank you.
