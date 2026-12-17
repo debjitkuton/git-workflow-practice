@@ -43,5 +43,5 @@ AI tools were used for understanding of few commands.
 Thank you.
 
 
-==New Feature==
-A task management module will be added to this project.
+==Project Status==
+Project is currently being tested.
