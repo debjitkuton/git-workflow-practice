@@ -44,4 +44,4 @@ Thank you.
 
 
 ==Project Status==
-Project is currently being tested.
+Project completed successfully and is currently being tested.
